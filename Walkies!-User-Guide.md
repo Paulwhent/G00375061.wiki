@@ -1,4 +1,4 @@
-Dog Owner App (Basic,very!):
+Welcome to the Walkies! dog owner App:
 
 **home_page:** This page, titled 'Walkies' at the top, displays an image of a dog in the content and has three clickable buttons at the bottom. The first button triggers the Flashlight function, a Native/Cordova plugin feature. The second button is a link to the walks_page. Button three links to the dog_page
 

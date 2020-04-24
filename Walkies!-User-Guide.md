@@ -21,4 +21,4 @@ Welcome to the Walkies! dog owner App:
 
 **details_page:** This page, 'dogname' Profile, should display the input data from the previous page. Currently, it only retrieves and displays the 'name' that was entered and stored. There is also a Back button to return to the previous_page.
 
-
+![](https://github.com/Paulwhent/G00375061/blob/master/details_page.png)
